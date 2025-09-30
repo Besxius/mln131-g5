@@ -1,6 +1,6 @@
 import './App.css'
 import { useState } from 'react'
-import Footer from './components/footer.jsx'
+import Footer from './components/Footer.jsx'
 import Header from './components/Header.jsx'
 import Taskbar from './components/Taskbar.jsx'
 import SpeechList from './components/SpeechList.jsx'
