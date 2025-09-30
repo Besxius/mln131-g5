@@ -1,0 +1,38 @@
+.gallery-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(250px, 1fr)); /* Tự động chia cột */
+  gap: 20px; /* Khoảng cách giữa các khung */
+  padding: 20px;
+}
+
+.photo-frame {
+  position: relative;
+  background-color: #fff;
+  border: 10px solid #ccc; /* Khung viền đơn giản */
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1); /* Hiệu ứng đổ bóng */
+  padding: 10px;
+  overflow: hidden;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.photo {
+  width: 100%;
+  height: 100%;
+  object-fit: contain; /* Giữ tỷ lệ hình ảnh */
+}
+
+/* Tùy chỉnh thêm để có khung viền 3D hoặc cầu kỳ hơn */
+.frame-border {
+  /* Ví dụ về một viền giả */
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  border: 5px solid #6b4e3e; /* Màu gỗ */
+  box-shadow: inset 0 0 10px rgba(0, 0, 0, 0.5); /* Tạo hiệu ứng chiều sâu */
+}
+@keyframes fadeIn { from { opacity: 0; transform: translateY(10px); } to { opacity: 1; transform: translateY(0); } }
+.animate-fadeIn { animation: fadeIn 0.5s ease-out; }
